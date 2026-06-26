@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    # JDBC connection URL pointing to your local MySQL instance and database
+    url: jdbc:mysql://localhost:3306/table_per_class
+
+    # Database configuration credentials (update these to match your local MySQL root setup)
+    username: root
+    password: root
+
+    # Explicitly specifies the MySQL Driver class
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+    show-sql: true
